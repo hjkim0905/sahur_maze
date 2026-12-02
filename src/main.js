@@ -1374,6 +1374,14 @@ window.addEventListener('keyup', (e) => {
     if (e.code === 'ShiftLeft') isRunning = false;
 });
 
+window.addEventListener('blur', () => {
+    move.forward = false;
+    move.backward = false;
+    move.left = false;
+    move.right = false;
+    isRunning = false;
+});
+
 // 씬 생성 후, 바닥 추가
 const groundGeometry = new THREE.PlaneGeometry(100, 100);
 const groundMaterial = new THREE.MeshStandardMaterial({
