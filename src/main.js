@@ -1898,6 +1898,7 @@ Object.assign(document.body.style, {
 
 // Pointer Lock 활성화
 renderer.domElement.addEventListener('click', () => {
+    if (gameState !== 'playing') return;
     renderer.domElement.requestPointerLock();
 });
 
